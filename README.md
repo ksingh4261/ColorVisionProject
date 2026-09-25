@@ -1,15 +1,15 @@
-# Replace with your unique project name
+# Color Palette Checker
 
 ## Description
 
 **version 1.0**
 
-Replace with a description of *what* your program does (not *how* it works)
+This program allows users to select two colors from a palette and checks whether the colors may be difficult to distinguish for people with color blindness.
 
 
 ## Developer
 
-Replace with your name
+Karan Singh
 
 ## Example
 
@@ -23,5 +23,14 @@ g++ --std=c++11 *.cpp -o cvp
 Here is an example of the program running:
 
 ```
-Replace this with a copy-pasted example of the input/output of your program running.
+Color Palette Checker
+1. Red
+2. Green
+3. Blue
+4. Yellow
+Choose your first color: 1
+Choose your second color: 2
+Red and green may be difficult to distinguish for some people with color blindness.
+Your first color was Red.
+Would you like to check another pair? (yes/no): no
 ```
