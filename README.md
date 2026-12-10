@@ -2,11 +2,11 @@
 
 ## Description
 
-**version 1.0**
+## Version 1.0 Updates
 
 This program allows users to select two colors from a palette and checks whether the colors may be difficult to distinguish for people with color blindness.
 
-## version 2.0 Updates
+## Version 2.0 Updates
 
 Version 2.0 improves the Color Palette Checker by adding a history of the user's color checks. The program now uses a vector to store the results of each color combination checked by the user.
 
