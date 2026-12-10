@@ -48,3 +48,14 @@ Color Check History:
 1. Red and Green may be difficult to distinguish for some people with color blindness. Try using Blue and Yellow or add labels and patterns.
 Results were saved to color_history.txt
 ```
+## Version 3.0 Updates
+
+Version 3.0 improves the Color Palette Checker by introducing a `ColorPaletteChecker` class. The class organizes the program's data and functions using object-oriented programming.
+
+The color palette now includes eight colors: Red, Green, Blue, Yellow, Orange, Purple, Brown, and Gray. The program also provides more detailed warnings for color combinations that may be difficult to distinguish for people with different types of color vision deficiency.
+
+The program now validates the user's yes/no response, allowing only valid answers before continuing or exiting.
+
+File input and output have also been improved. The program loads previously saved color-checking results from `color_history.txt` and saves new results to the same file.
+
+These updates improve the program's organization, usability, and accessibility. 
